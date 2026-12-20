@@ -3,6 +3,7 @@
 ## Android App
 
 Android 壳使用 Capacitor，默认加载线上入口 `https://zoelin.netlify.app/`。
+在 Android App 内侧滑返回时，会优先关闭弹窗或触发当前页面的「返回」操作，而不是直接退出到手机桌面。
 
 从 GitHub 下载 APK：
 
