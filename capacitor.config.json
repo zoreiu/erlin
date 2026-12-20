@@ -1,0 +1,16 @@
+{
+  "appId": "com.zoreiu.erlin",
+  "appName": "凛凛机",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "url": "https://zoelin.netlify.app/",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true,
+    "backgroundColor": "#f7f2f4",
+    "overScrollMode": "never"
+  }
+}

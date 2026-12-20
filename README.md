@@ -1,5 +1,34 @@
 # 凛凛机（我的小手机）
 
+## Android App
+
+Android 壳使用 Capacitor，默认加载线上入口 `https://zoelin.netlify.app/`。
+
+从 GitHub 下载 APK：
+
+1. 打开仓库的 **Actions** 标签页，选择 **Build Android APK**。
+2. 点 **Run workflow**，再点绿色的 **Run workflow** 确认。
+3. 等任务完成后打开这次运行，在页面底部 **Artifacts** 下载 `linlin-phone-debug-apk`。
+4. 解压下载的文件，在安卓手机上打开 `app-debug.apk` 安装。
+
+推送到 `main` 分支也会自动打包。调试 APK 适合自己安装测试；发布到应用商店还需要签名配置。
+
+本地构建：
+
+```bash
+npm ci
+npm run android:sync
+npm run android:open
+```
+
+在 Android Studio 中运行或构建 APK，也可以直接执行：
+
+```bash
+npm run android:build
+```
+
+生成的调试 APK 位于 `android/app/build/outputs/apk/debug/app-debug.apk`。
+
 一个在浏览器里运行的「AI 陪伴手机」：你给 TA 配好角色卡和 AI 接口，就能和 TA 聊天、发朋友圈、点外卖、一起学习、一起听歌、玩小游戏……
 
 纯前端，**没有后端、不需要数据库、不需要环境变量**。所有数据（角色、聊天、API Key）都只存在你自己的浏览器里。
